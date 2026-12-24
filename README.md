@@ -238,6 +238,12 @@ automation:
 
 ---
 
+### 3D-printed beacon case
+
+A sealed, tape-mounted case for the Holyiot 22049 beacon, with Fusion, STEP and STL files: see [hardware/beacon-case](hardware/beacon-case/README.md). Prototype v1.0, not yet printed or water-tested.
+
+---
+
 ### Troubleshooting
 
 | Problem | Solution |
@@ -496,6 +502,12 @@ automation:
           title: "Attenzione"
           message: "Il secchio della carta risulta disperso da 30 minuti!"
 ```
+
+---
+
+### Contenitore beacon stampato in 3D
+
+Contenitore stagno da fissare con biadesivo per il beacon Holyiot 22049, con file Fusion, STEP e STL: vedi [hardware/beacon-case](hardware/beacon-case/README.md). Prototipo v1.0, non ancora stampato né provato in acqua.
 
 ---
 
